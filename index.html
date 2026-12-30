@@ -16,7 +16,7 @@
 <p class="eyebrow">Legal</p>
 
 <h1>Privacy Policy — mashNet</h1>
-<p class="updated">Last updated: 2026-12-16</p>
+<p class="updated">Last updated: 2026-12-30</p>
 
 <p>mash (“we”) provides the <strong>mashNet</strong> smart home platform, delivered through property managers and builders. This policy explains what data the <strong>mashNet app</strong> (iOS and Android) and the <strong>mashNet Nexus device</strong> collect, why, and how it is used.</p>
 
@@ -35,17 +35,19 @@
   <li>Operational telemetry (uptime, network connectivity status, software version, error rates).</li>
 </ul>
 
-<p><strong>Diagnostic data</strong> (collected automatically when the app or Nexus runs):</p>
+<p><strong>Diagnostic data</strong>:</p>
 <ul>
-  <li>Crash reports and performance traces (via <a href="https://sentry.io">Sentry</a>).</li>
-  <li>Crash reports are <strong>linked to your account user ID</strong>, home and Nexus serial number so we can find and fix the problem you hit. They do not include your name, email address or IP address.</li>
+  <li>Crash reports and performance traces, collected automatically when the app or Nexus runs.</li>
+  <li>Diagnostic logs. Your Nexus may send its log automatically after a failure, and our support team can request it to fix a problem. The app sends its log only when you tap “Send log”. Logs can include home, room, device and WiFi network names, and network addresses. We use automatic filters to remove passwords, PINs and access codes.</li>
+  <li>This data is processed by third-party service providers such as Amazon Web Services (AWS) and Sentry.</li>
+  <li>Crash reports are <strong>linked to your account user ID</strong>, home and Nexus serial number so we can find and fix the problem you hit. They do not include your name or email address. They can include local network addresses.</li>
 </ul>
 
 <p>We do <strong>not</strong> collect:</p>
 <ul>
   <li>Your location beyond identifying the WiFi network during setup.</li>
   <li>Audio, video, or images. The camera, or a photo you choose from your library, is used only to read a setup QR code or the text on a Nexus label. This happens on your phone; the image is never stored by us or uploaded.</li>
-  <li>Bluetooth and local network data beyond what setup needs. They are used only to find, set up and talk to your Nexus and smart-home devices on your network, never to track you.</li>
+  <li>Bluetooth and local network data beyond what setup and diagnostics need. They are used only to find, set up and talk to your Nexus and smart-home devices on your network, and to fix problems with them, never to track you.</li>
   <li>Browsing history or activity outside the mashNet app.</li>
   <li>Advertising identifiers. We do not advertise.</li>
 </ul>
@@ -62,7 +64,7 @@
 <h2>Where your data lives</h2>
 <ul>
   <li>Account data and home configuration: Amazon Web Services (AWS), US-East region.</li>
-  <li>Diagnostic data: Sentry (sentry.io).</li>
+  <li>Diagnostic data: Amazon Web Services (AWS), US-East region, and Sentry (sentry.io).</li>
   <li>Local device state: your mashNet Nexus, on your home network.</li>
 </ul>
 
